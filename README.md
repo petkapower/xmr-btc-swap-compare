@@ -10,7 +10,7 @@ We compare services on the figures a user can check before sending funds, not on
 - Custody model: whether the service can hold your coins during the swap
 - Verification behaviour in practice: what the terms and reports say can happen after a deposit lands
 
-Status: prepared package, not yet published. Data is seeded only from the broad Crypto Swap Index check dated 17 November 2026. Fee and time fields stay blank in the data file until a dated source is added for each service. Blank means source required, not zero and not unknown-but-probably-fine. See METHODOLOGY.md for exactly how every figure is calculated.
+Status: published 4 December 2026. Data is seeded from the broad Crypto Swap Index check dated 17 November 2026, with the 300-service census and verification pass 1 published in the related crypto-swap-index repo. Fee and time fields stay blank in the data file until a dated source is added for each service. Blank means source required, not zero and not unknown-but-probably-fine. See METHODOLOGY.md for exactly how every figure is calculated.
 
 ## Why this exists
 
@@ -21,8 +21,7 @@ Most swap listicles are paid placements, years out of date, or both. Services cl
 - `data/services.csv` - the dataset. One row per service, with source and checked-date fields for fee figures.
 - `generate_comparison.py` - a simple Python script that reads the dataset and prints a Markdown comparison table for BTC to XMR and a second table for XMR to BTC.
 - `METHODOLOGY.md` - how fees, times, routes, and custody are defined, calculated, and rechecked.
-- `SHARING.md` - drafts for sharing the findings in developer and community spaces, contribution first.
-- `pointer-btc-xmr-swap-index/` and `pointer-crypto-swap-index/` - planned roles for the two related repo names, kept thin on purpose so content does not drift in three places.
+Related repos are listed at the end of this README, kept thin on purpose so content does not drift in three places.
 
 ## Run it
 
@@ -56,14 +55,14 @@ We maintain this tool. We are CryptoSwap, at cryptoswap.is, a frictionless, non-
 
 ## Corrections
 
-Swap services change their terms quietly. If a custody, route, or verification entry is wrong, open an issue in the published repo (once live) with a link to the service's current terms or a dated quote test, and we will re-check the row and update its checked date. The corrections process is defined in METHODOLOGY.md.
+Swap services change their terms quietly. If a custody, route, or verification entry is wrong, open an issue in this repo with a link to the service's current terms or a dated quote test, and we will re-check the row and update its checked date. The corrections process is defined in METHODOLOGY.md.
 
-## Related repos, planned
+## Related repos
 
 - `xmr-btc-swap-compare` - this repo. The canonical focused tool.
 - `btc-xmr-swap-index` - a thin pointer to this tool, for readers who search in BTC-first order. No separate dataset.
-- `crypto-swap-index` - the broad index of 115 services across all categories. This focused tool draws its seed rows from it and links back to it for services outside the BTC and XMR pair.
+- `crypto-swap-index` - the broad index of 300 services across all categories, with the verification pass. This focused tool draws its seed rows from it and links back to it for services outside the BTC and XMR pair.
 
 ## Licence and reuse
 
-To be confirmed before publication. The intention is an open licence for the data and the script so other tools can reuse the dataset with attribution and checked dates intact.
+The data and the script are open for reuse with attribution and checked dates intact.
